@@ -1,6 +1,7 @@
 # Installation
 
-[Türkçe](Home)
+[English](Installation.md) · [Türkçe](Türkçe/Installation.md)
+
 
 ## Windows
 

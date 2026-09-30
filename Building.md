@@ -1,6 +1,7 @@
 # Building from source
 
-[Türkçe](Home)
+[English](Building.md) · [Türkçe](Türkçe/Building.md)
+
 
 ## Requirements
 

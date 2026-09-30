@@ -1,6 +1,7 @@
 # Extending the dataset
 
-[Türkçe](TR-Dataset)
+[English](Dataset.md) · [Türkçe](Türkçe/Dataset.md)
+
 
 The dataset is the program's source of truth. Adding or correcting a module family
 means editing `src/data/mk100_dataset.json` — not the source code.
@@ -86,7 +87,7 @@ Observations are real vehicle codes. Useful extra fields:
   "bytes": ["10", "2A", "80", "0C", "31", "25", "00", "2B"],
   "byte_count": 8,
   "coding": "102A800C3125002B",
-  "source": "address 03 record",
+  "source": "vagcode.info/address-03",
   "source_id": "..."
 }
 ```

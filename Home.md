@@ -1,20 +1,19 @@
 # VAG ABS Coding Calculator — Wiki
 
-[English](Home) · [Türkçe](TR-Home)
+[English](Home.md) · [Türkçe](Home.tr.md)
 
-> Full documentation is also kept in the repository under `docs/`.
 
 ## Contents
 
-1. [Home](Home) — overview *(this page)*
-2. [Installation](Installation) — Windows, macOS, Linux
-3. [Decoding a coding](Decoding) — how the Decode tab works
-4. [Generating a coding](Generating) — how the Generate tab works
-5. [VIN decoding](VIN) — VIN structure and the VIN tab
-6. [Module families](Families) — the 13 families and how to identify one
-7. [The mirror rule](Mirror-Rule) — what it is and why it exists
-8. [Extending the dataset](Dataset) — adding a family
-9. [Building from source](Building) — development setup
+1. [Home](Home.md) — overview
+2. [Installation](Installation.md) — Windows, macOS, Linux
+3. [Decoding a coding](Decoding.md) — how the Decode tab works
+4. [Generating a coding](Generating.md) — how the Generate tab works
+5. [VIN decoding](VIN.md) — VIN structure and the VIN tab
+6. [Module families](Families.md) — the 13 families and how to identify one
+7. [The mirror rule](Mirror-Rule.md) — what it is and why it exists
+8. [Extending the dataset](Dataset.md) — adding a family
+9. [Building from source](Building.md) — development setup
 
 ## What this program is
 
