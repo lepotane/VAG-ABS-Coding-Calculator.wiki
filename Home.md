@@ -1,0 +1,1 @@
+See `docs/Home.md` in the repository — the full documentation is kept in the repo.
