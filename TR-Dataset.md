@@ -88,7 +88,7 @@ Gözlemler gerçek araç kodlarıdır. Yararlı ek alanlar:
   "bytes": ["10", "2A", "80", "0C", "31", "25", "00", "2B"],
   "byte_count": 8,
   "coding": "102A800C3125002B",
-  "source": "address 03 record",
+  "source": "vagcode.info/address-03",
   "source_id": "..."
 }
 ```

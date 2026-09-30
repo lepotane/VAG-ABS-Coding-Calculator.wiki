@@ -1,6 +1,6 @@
 # Generating a coding
 
-[Türkçe]()
+[Türkçe](Home)
 
 The Generate tab builds a long coding from what you know about the vehicle.
 

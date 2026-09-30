@@ -1,6 +1,6 @@
 # Installation
 
-[Türkçe]()
+[Türkçe](Home)
 
 ## Windows
 

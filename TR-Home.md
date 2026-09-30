@@ -1,18 +1,20 @@
 # VAG ABS Coding Calculator — Wiki
 
-[English](../Home) · [Türkçe](Home)
+[English](Home) · [Türkçe](TR-Home)
+
+> Ayrıntılı belgeler depodaki `docs/` klasöründe de tutulmaktadır.
 
 ## İçindekiler
 
-1. [Ana sayfa](Home) — genel bakış
-2. [Kurulum](Installation) — Windows, macOS, Linux
-3. [Kod çözümleme](Decoding)
-4. [Kod üretme](Generating)
-5. [VIN çözümleme](VIN)
-6. [Modül aileleri](Families)
-7. [Ayna kuralı](Mirror-Rule)
-8. [Veri setini genişletme](Dataset)
-9. [Kaynaktan derleme](Building)
+1. [Ana sayfa](TR-Home) — genel bakış *(bu sayfa)*
+2. [Kurulum](TR-Installation) — Windows, macOS, Linux
+3. [Kod çözümleme](TR-Decoding)
+4. [Kod üretme](TR-Generating)
+5. [VIN çözümleme](TR-VIN)
+6. [Modül aileleri](TR-Families)
+7. [Ayna kuralı](TR-Mirror-Rule)
+8. [Veri setini genişletme](TR-Dataset)
+9. [Kaynaktan derleme](TR-Building)
 
 ## Program ne yapar
 

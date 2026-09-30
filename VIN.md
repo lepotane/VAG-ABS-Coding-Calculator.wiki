@@ -1,6 +1,6 @@
 # VIN decoding
 
-[Türkçe]()
+[Türkçe](Home)
 
 ## Structure
 

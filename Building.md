@@ -1,6 +1,6 @@
 # Building from source
 
-[Türkçe]()
+[Türkçe](Home)
 
 ## Requirements
 

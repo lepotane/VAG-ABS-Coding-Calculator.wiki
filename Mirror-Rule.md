@@ -1,6 +1,6 @@
 # The mirror rule
 
-[Türkçe]()
+[Türkçe](Home)
 
 ## What it is
 

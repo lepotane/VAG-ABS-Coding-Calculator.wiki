@@ -1,6 +1,6 @@
 # VAG ABS Coding Calculator — Wiki
 
-[English](Home) · [Türkçe](Türkçe/Home)
+[English](Home) · [Türkçe](TR-Home)
 
 > Full documentation is also kept in the repository under `docs/`.
 

@@ -1,6 +1,6 @@
 # Decoding a coding
 
-[Türkçe]()
+[Türkçe](Home)
 
 The Decode tab turns a raw long coding into a byte-by-byte explanation and checks
 whether the block is internally consistent.
